@@ -1,0 +1,2 @@
+Tango Icon Theme 0.8.90 (tango.freedesktop.org) — domínio público.
+Só os ícones usados pelo site foram copiados. Pastas 16/22/32 = PNG; svg = escalável.

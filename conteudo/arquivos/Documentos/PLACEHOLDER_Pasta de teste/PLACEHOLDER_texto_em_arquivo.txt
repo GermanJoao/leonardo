@@ -1,0 +1,2 @@
+Conteúdo de teste de um texto guardado em arquivo separado.
+Este arquivo só abre com o site num servidor.

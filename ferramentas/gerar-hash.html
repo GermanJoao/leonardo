@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Gerar hash de senha</title>
+  <style>
+    body { margin: 0; padding: 32px 16px; background: #15161a; color: #e6e6e8; font: 15px/1.5 system-ui, sans-serif; }
+    main { max-width: 620px; margin: 0 auto; }
+    h1 { font-size: 20px; margin: 0 0 6px; }
+    p { color: #a3a6ad; }
+    label { display: block; margin: 18px 0 6px; }
+    input, output { display: block; width: 100%; box-sizing: border-box; padding: 8px 10px; border: 1px solid #000; border-radius: 4px; background: #0e0f11; color: #e6e6e8; font: 14px ui-monospace, Menlo, Consolas, monospace; }
+    output { min-height: 38px; word-break: break-all; user-select: all; }
+    button { margin-top: 10px; padding: 6px 14px; border: 1px solid #000; border-radius: 4px; background: #2f7fb8; color: #fff; font: inherit; cursor: pointer; }
+    code { background: #0e0f11; padding: 1px 5px; border-radius: 3px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Gerar hash de senha</h1>
+    <p>Ferramenta do autor (não faz parte do computador do jogo). Digite a senha e copie o resultado para
+      <code>senha_hash</code> em <code>conteudo/config.js</code> ou em <code>bloqueio: { senha_hash: "…" }</code> de um arquivo.</p>
+    <p>Maiúsculas, acentos e espaços extras não importam: <code>"Café  Preto"</code> e <code>"cafe preto"</code> dão o mesmo resultado.</p>
+    <label for="senha">Senha</label>
+    <input id="senha" type="text" autocomplete="off" spellcheck="false">
+    <label for="saida">Hash (copie isto)</label>
+    <output id="saida" for="senha"></output>
+    <button type="button" id="copiar">Copiar</button>
+  </main>
+  <script src="../js/registro.js"></script>
+  <script src="../js/util.js"></script>
+  <script src="../js/crypto.js"></script>
+  <script>
+    var campo = document.getElementById('senha'), saida = document.getElementById('saida');
+    campo.addEventListener('input', function () {
+      saida.textContent = campo.value.trim() ? ARG.Cripto.hashSenha(campo.value) : '';
+    });
+    document.getElementById('copiar').addEventListener('click', function () {
+      var t = saida.textContent;
+      if (!t) return;
+      if (navigator.clipboard) navigator.clipboard.writeText(t).catch(function () {});
+      var r = document.createRange(); r.selectNodeContents(saida);
+      var s = getSelection(); s.removeAllRanges(); s.addRange(r);
+    });
+    campo.focus();
+  </script>
+</body>
+</html>

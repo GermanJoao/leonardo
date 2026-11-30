@@ -1,0 +1,2 @@
+Coloque aqui papel de parede, foto de perfil e sons.
+Ex.: em config.js, papel_de_parede: "assets/fundo.jpg"

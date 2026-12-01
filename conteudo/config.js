@@ -14,7 +14,7 @@ CONFIG({
   // Mostra no topo da tela um botão com avisos sobre o conteúdo
   // (arquivo que não existe, data errada, PLACEHOLDER esquecido…).
   // >>> DEIXE false ANTES DE PUBLICAR. <<<
-  modo_autor: true,
+  modo_autor: false,
 
   site: {
     titulo_aba: "Sem título",             // texto da aba do navegador

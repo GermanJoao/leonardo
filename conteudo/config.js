@@ -33,9 +33,9 @@ CONFIG({
   },
 
   maquina: {
-    nome_maquina: "PC-01",       // nome do "disco" no explorador
-    usuario: "usuario",
-    nome_exibicao: "Usuário",    // nome na tela de entrada
+    nome_maquina: "PC-LEONARDO",       // nome do "disco" no explorador
+    usuario: "leonardo",
+    nome_exibicao: "Leonardo Amaral",    // nome na tela de entrada
     avatar: null                 // ex.: "assets/foto-perfil.jpg" (dentro de conteudo/)
   },
 
@@ -73,7 +73,7 @@ CONFIG({
 
     // Notas amarelas coladas na tela. x e y em % da tela. rotacao em graus (opcional).
     notas_adesivas: [
-      { texto: "PLACEHOLDER_nota adesiva de teste.", x: 72, y: 8, rotacao: 2 }
+      { texto: "IPVA 2ª parcela até dia 20!\n\nligar no provedor (de novo)", x: 74, y: 6, rotacao: 2 }
     ]
   },
 
@@ -96,7 +96,7 @@ CONFIG({
   },
 
   email: {
-    conta: "usuario@exemplo.test"  // aparece no topo do app de e-mail ("" para esconder)
+    conta: "leonardo.amaral@mail.comp"  // aparece no topo do app de e-mail ("" para esconder)
   },
 
   explorador: {

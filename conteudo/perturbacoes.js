@@ -27,10 +27,5 @@
  * ============================================================
  */
 PERTURBACOES([
-  {
-    id: "PLACEHOLDER_exemplo",
-    uma_vez: true,
-    gatilho: { tipo: "apos_abrir", caminho: "/Documentos/PLACEHOLDER_Pasta de teste/PLACEHOLDER_tabela.csv", atraso_s: 5 },
-    efeito: { tipo: "aviso_sistema", titulo: "Sistema", texto: "PLACEHOLDER_aviso de teste." }
-  }
+  // (nenhum evento ainda)
 ]);
